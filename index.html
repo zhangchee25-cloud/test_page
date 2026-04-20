@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>测试页</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <h1 class="title">测试网页</h1>
+        <p class="subtitle">本地静态页面，用于快速验证浏览器与样式是否正常。</p>
+      </header>
+
+      <main class="main">
+        <section class="card" aria-labelledby="demo-heading">
+          <h2 id="demo-heading">交互演示</h2>
+          <p class="hint">点击下方按钮，确认 JavaScript 是否执行。</p>
+          <div class="row">
+            <button type="button" class="btn" id="btn-count">点击计数</button>
+            <span class="badge" id="count-display" aria-live="polite">0</span>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="info-heading">
+          <h2 id="info-heading">环境信息</h2>
+          <dl class="meta">
+            <dt>当前地址</dt>
+            <dd><code id="location-href">—</code></dd>
+            <dt>视口宽度</dt>
+            <dd><code id="viewport-w">—</code></dd>
+          </dl>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>用浏览器直接打开 <code>index.html</code>，或使用任意静态服务器托管本目录。</p>
+      </footer>
+    </div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
